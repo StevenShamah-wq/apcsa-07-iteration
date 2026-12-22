@@ -1,6 +1,29 @@
+import java.util.Scanner;
+
 public class TimesTable {
     public static void main(String[] args) {
-        int n = 7;
-        // for loop here
+        Scanner in = new Scanner(System.in);
+        System.out.print("What is n ");
+        int n = in.nextInt();
+        System.out.print("What is the limit ");
+        int limit = in.nextInt();
+        for (int i = 1; i <= limit; i++) {
+            System.out.print(i + " ");
+        }
+        System.out.println();
+        System.out.println("------");
+        for (int z = 1; z <= limit; z*=n) {
+            System.out.println(z + " ");
+        }
+        System.out.println();
+        System.out.println("------");
+        for (int x = limit; x <= limit && x > 0; x--) {
+            System.out.print(x + " ");
+        }
+        System.out.println();
+        System.out.println("------");
+         for (int j = 2; j <= limit; j+=2) {
+            System.out.print(j + " ");
+         }
     }
 }
